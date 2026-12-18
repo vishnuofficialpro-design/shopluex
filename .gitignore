@@ -11,6 +11,9 @@ venv/
 # Collected static files
 staticfiles/
 
+# Local database backup
+shopluxe_backup.sql
+
 # IDE
 .idea/
 *.swp
